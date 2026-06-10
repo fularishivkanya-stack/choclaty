@@ -1,0 +1,119 @@
+{
+  "products" :[
+  {
+    "name": "Classic Truffle Box",
+    "price": 24.99,
+    "description": "Six handcrafted truffles with dark, milk, and caramel fillings.",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.ifUyHx9c4Ht-JOU2Ya-zBAHaHa?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Milk Chocolate Almond",
+    "price": 18.5,
+    "description": "Rich milk chocolate studded with crunchy almonds.",
+    "image": "https://www.candyattic.com/v/vspfiles/photos/MCALMD-2.png"
+  },
+  {
+    "name": "Salted Caramel Bites",
+    "price": 19.99,
+    "description": "Soft caramel centers, salted sea crystals, and premium chocolate.",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.aEA5NTYCCBAbAhD-HrWHQgHaJ4?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Berry Dark Chocolate",
+    "price": 22.0,
+    "description": "Intense dark chocolate with sweet raspberry and blueberry notes.",
+    "image": "https://thumbs.dreamstime.com/b/chocolate-bar-berry-filling-white-background-stack-dark-chocolate-stuffed-berries-chocolate-concept-chocolate-bar-265837972.jpg"
+  },
+  {
+    "name": "Hazelnut Praline",
+    "price": 20.75,
+    "description": "Creamy praline and crunchy hazelnut in a smooth chocolate shell.",
+    "image": "https://thumbs.dreamstime.com/z/crunchy-hazelnut-praline-isolated-transparent-background-360129305.jpg"
+  },
+  {
+    "name": "Mint Chocolate Thins",
+    "price": 16.99,
+    "description": "Light mint chocolate slices with a refreshing finish.",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.UVM1dtS4QHDiJhEA6e5ZiAHaHa?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "White Chocolate Dream",
+    "price": 21.5,
+    "description": "Smooth white chocolate with creamy vanilla flavor.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.-ocYKNxQw-1Ic95iWgGmvgHaIr?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Crunchy Nut Delight",
+    "price": 23.99,
+    "description": "Loaded with roasted nuts and silky milk chocolate.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2021/1/HQ/XI/KL/12329459/delight-nut-peanut-butter-crunchy-1000x1000.jpeg"
+  },
+  {
+    "name": "Caramel Crunch Bar",
+    "price": 17.99,
+    "description": "Golden caramel layered with crispy chocolate crunch.",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.QJjwfod_ORXHjPbl7U1-qAHaHR?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Coffee Mocha Chocolate",
+    "price": 20.0,
+    "description": "Chocolate infused with rich coffee and mocha flavor.",
+    "image": "https://tse1.explicit.bing.net/th/id/OIP.nWre-KRCep8c5g0RniuFxgHaLI?cb=thfvnextfalcon&w=1080&h=1624&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Coconut Choco Bites",
+    "price": 18.75,
+    "description": "Sweet coconut filling wrapped in creamy chocolate.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.NAApFEvWzpD3VKJOr_bTaQHaJ4?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Royal Dark Collection",
+    "price": 26.99,
+    "description": "Luxury dark chocolates crafted for rich cocoa lovers.",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.Y3GlRnSHigSTVkZQAoWEQQHaPQ?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+   "name": "dairy milk silk",
+    "price":16.99,
+   "description" : "Smooth and creamy Dairy Milk Silk chocalate",
+    "image": "https://m.media-amazon.com/images/I/71w7ppkACUL.jpg"
+},
+{
+    "name": "Dairy Milk Fruit and Nut",
+    "price": 19.50,
+    "description": "classic Dairy Milk with crunchy nuts and sweet raisins.",
+    "image": "https://m.media-amazon.com/images/I/71of1TmVioL.jpg"
+},
+{
+  "name": "kitkat Classic",
+  "price":12.99,
+  "description": "Cricpy wafer fingers coated in delicious milk chocalate.",
+  "image" : "https://m.media-amazon.com/images/I/71vXIZLF+FL._AC_SL1200_.jpg"
+},
+{
+  "name":"Kitkat dark chocalate",
+  "price": 14.99,
+  "description": "Crunchy kitkat wafers covered in rich dark chocalate.",
+  "image": "https://m.media-amazon.com/images/I/81cxxRUfOXL._SL1500_.jpg"
+},
+{
+    "name": "Snickers Peanut Bar",
+    "price": 14.99,
+    "description": "Loaded with peanuts, caramel, and nougat in milk chocolate.",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.NtrNcvkNWkfHkMibT1_DhAHaEg?cb=thfvnextfalcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+},
+
+{
+    "name": "Ferrero Rocher Pack",
+    "price": 29.99,
+    "description": "Premium hazelnut chocolates with crunchy wafer shell.",
+    "image":"https://thfvnext.bing.com/th/id/OIP.Iip8oXXrsnNhfIT-T-vedQHaHa?o=7&cb=thfvnextfalconrm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+},
+
+{
+    "name": "Bournville Dark Chocolate",
+    "price": 18.99,
+    "description": "Rich and intense dark chocolate for cocoa lovers.",
+    "image":"https://m.media-amazon.com/images/I/61RpNlxUQrL._SL1100_.jpg"
+}
+]}
